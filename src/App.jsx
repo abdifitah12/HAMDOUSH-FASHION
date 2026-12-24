@@ -22,7 +22,7 @@ const products = [
     name: "Elegant Embroidered Maxi Dress",
     price: 69.99,
     oldPrice: 89.99,
-    image: "/images/green.jpg",
+    image: "/images/black3.jpg",
     category: "Maxi Dresses",
     reviews: 248,
     bestSeller: true
@@ -41,7 +41,7 @@ const products = [
     name: "Formal Evening Dress",
     price: 79.99,
     oldPrice: 99.99,
-    image: "/images/black.jpg",
+    image: "/images/black1.jpg",
     category: "Evening Dresses",
     reviews: 312,
     bestSeller: true
@@ -60,17 +60,17 @@ const products = [
     name: "Modest Tiered Dress",
     price: 59.99,
     oldPrice: 74.99,
-    image: "/images/blue.jpg",
+    image: "/images/black2.jpg",
     category: "Modest Dresses",
     reviews: 118
   }
 ];
 
  const categories = [
-  { name: "Maxi Dresses", image: "/images/green.jpg" },
-  { name: "Evening Dresses", image: "/images/black.jpg" },
+  { name: "Maxi Dresses", image: "/images/black3.jpg" },
+  { name: "Evening Dresses", image: "/images/black1.jpg" },
   { name: "Casual Dresses", image: "/images/purple.jpg" },
-  { name: "Modest Dresses", image: "/images/blue.jpg" },
+  { name: "Modest Dresses", image: "/images/black2.jpg" },
   { name: "Party Dresses", image: "/images/pinky.jpg" },
   { name: "New Arrivals", icon: "NEW" },
   { name: "Sale", icon: "%" }
@@ -83,6 +83,23 @@ function StoreDetails() {
         <Phone aria-hidden="true" />
         <h3>Call Us</h3>
         <a href="tel:+16144464349">(614) 446-4349</a>
+        <a
+          className="snapchat-link"
+          href="https://www.snapchat.com/add/faynustaqalbiga"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>
+            <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="white" stroke="black" strokeWidth="1.4" strokeLinejoin="round"
+                d="M12 1.5C7 1.5 5.6 5 6 9c-3-1.3-4 1.2-.8 2.3 1.9.7-.8 5-4 5.8.4 1.3 2.2 1.2 3.6 1.7l.5 1.6c3.8-.9 4 2 6.7 2s2.9-2.9 6.7-2l.5-1.6c1.4-.5 3.2-.4 3.6-1.7-3.2-.8-5.9-5.1-4-5.8C22 10.2 21 7.7 18 9c.4-4-1-7.5-6-7.5Z"
+              />
+            </svg>
+            Follow Us on Snapchat
+          </span>
+          @faynustaqalbiga
+        </a>
       </section>
       <section>
         <MapPin aria-hidden="true" />

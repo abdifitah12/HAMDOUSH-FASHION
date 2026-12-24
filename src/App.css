@@ -577,6 +577,31 @@ footer p {
   color: white;
 }
 
+.store-details .snapchat-link {
+  display: grid;
+  gap: 12px;
+  width: fit-content;
+  margin: 4px auto 0;
+  padding: 0;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.snapchat-link span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fffc00;
+  color: black;
+  font-weight: 600;
+}
+
+.snapchat-link:is(:hover, :focus-visible) span {
+  background: #fffd78;
+}
+
 @media (max-width: 760px) {
   .store-details {
     grid-template-columns: 1fr;
